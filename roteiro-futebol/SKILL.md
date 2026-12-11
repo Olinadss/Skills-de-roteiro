@@ -88,4 +88,4 @@ GANCHOS ALTERNATIVOS
 
 Os rótulos dos blocos seguem o arquivo do estilo. O criador grava só o texto, sem os rótulos.
 
-Depois do formato acima, entregue sempre o **roteiro só com as falas** (sem rótulos, um parágrafo por bloco) dentro de um bloco de código, para o criador copiar com um toque. Toda vez que o roteiro for ajustado, mande de novo essa versão completa em bloco de código.
+Enquanto o roteiro está em revisão, entregue o texto normal (sem bloco de código), que é mais fácil de ler. **Só depois que o criador aprovar**, mande a versão final só com as falas (sem rótulos, um parágrafo por bloco) dentro de um bloco de código, para copiar com um toque, junto com o texto fixo da tela em outro bloco de código.
