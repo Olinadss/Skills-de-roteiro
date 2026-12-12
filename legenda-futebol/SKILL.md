@@ -61,3 +61,5 @@ HASHTAGS
 ```
 
 Se o roteiro estiver salvo em `roteiros/`, acrescente a legenda aprovada numa seção `## Legenda` do mesmo arquivo.
+
+Se a legenda faz parte da sequência da skill `roteiro-futebol`, depois que ela for aprovada use a skill `titulo-futebol` para os títulos.
