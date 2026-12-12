@@ -1,6 +1,6 @@
 ---
 name: legenda-futebol
-description: Escreve a legenda do post, o comentário para fixar e as hashtags de vídeos e posts de futebol do Danilo (DanilosOficial, "Futebol sem clubismo"). Use depois que um roteiro da skill roteiro-futebol for aprovado, ou sozinha quando pedirem legenda, descrição, caption, comentário fixado ou hashtags para Reels, Shorts, TikTok, cortes, memes ou fotos de futebol. O objetivo é gerar comentário e compartilhamento, que é onde os vídeos dele estão mais fracos.
+description: Escreve a legenda do post, o comentário para fixar e as hashtags de vídeos e posts de futebol do Danilo (DanilosOficial). Use depois que um roteiro da skill roteiro-futebol for aprovado, ou sozinha quando pedirem legenda, descrição, caption, comentário fixado ou hashtags para Reels, Shorts, TikTok, cortes, memes ou fotos de futebol. O objetivo é gerar comentário e compartilhamento, que é onde os vídeos dele estão mais fracos.
 ---
 
 # Legenda de post de futebol
@@ -20,10 +20,9 @@ O roteiro segura a atenção. A legenda tem outro trabalho: **fazer a pessoa com
 3. **Corpo curto.** De 2 a 4 linhas depois da primeira, com linha em branco entre elas. Pode ter um dado do roteiro (o mesmo, já checado) e a posição do criador ("pra mim...").
 4. **Termine com uma pergunta fácil de responder.** Sim ou não, um nome, um placar, "acertou ou errou". Pergunta que exige parágrafo não recebe resposta.
 5. **Gatilho de compartilhamento só quando fizer sentido.** Em tema de rivalidade ou de torcida: "manda pro teu amigo palmeirense que...". Em perfil ou notícia: "manda pra quem ainda não sabe quem é...". Uma linha, no máximo.
-6. **Assinatura opcional no fim:** `Futebol sem clubismo ⚽`.
-7. **Comentário para fixar:** uma segunda pergunta ou uma opinião curta do criador, diferente da pergunta da legenda. Serve para puxar as primeiras respostas e dar assunto para discussão.
-8. **De 3 a 5 hashtags do assunto:** clube, jogador ou técnico, competição. Nada de #futebol #viral #fyp em lista longa.
-9. **Emoji com moderação:** de 1 a 3 no total, só onde reforça o tom (😂 zoeira, 👀 polêmica, 🤔 dúvida).
+6. **Comentário para fixar:** uma segunda pergunta ou uma opinião curta do criador, diferente da pergunta da legenda. Serve para puxar as primeiras respostas e dar assunto para discussão.
+7. **De 3 a 5 hashtags do assunto:** clube, jogador ou técnico, competição. Nada de #futebol #viral #fyp em lista longa.
+8. **Emoji com moderação:** de 1 a 3 no total, só onde reforça o tom (😂 zoeira, 👀 polêmica, 🤔 dúvida).
 
 ## O que não fazer
 
@@ -51,8 +50,6 @@ LEGENDA
 <pergunta final>
 
 <gatilho de compartilhamento, se houver>
-
-Futebol sem clubismo ⚽
 
 COMENTÁRIO PARA FIXAR
 ...
