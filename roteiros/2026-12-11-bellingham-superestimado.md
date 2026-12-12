@@ -45,3 +45,25 @@ O problema é essa régua imaginária: todo jogador que não é perfeito virou s
 - Curtidas / comentários / compartilhamentos / salvamentos:
 - Comentários que se repetiram:
 - O que melhorar:
+
+## Legenda
+
+```
+Torcedor do Barça defendendo o Bellingham. Sim. 👀
+
+Dá pra criticar jogo ruim, fase, final perdida. Agora, dizer que ele não está entre os melhores do mundo é clubismo.
+
+Pra mim, reconhecer craque no rival não diminui ninguém.
+
+Top 5 do mundo hoje: o Bellingham está ou não está? 👇
+
+Manda pro teu amigo que jura que ele some em jogo grande.
+
+#Bellingham #RealMadrid #Barcelona #LaLiga
+```
+
+**Comentário para fixar:**
+
+```
+Se o Bellingham jogasse no Barça, alguém ia chamar ele de superestimado?
+```
