@@ -34,7 +34,9 @@ O roteiro segura a atenção. A legenda tem outro trabalho: **fazer a pessoa com
 
 ## Formato de saída
 
-Mostre primeiro em texto normal para revisão, com 3 opções de primeira linha (abordagens diferentes: pergunta, provocação, número). Depois que o criador aprovar, entregue cada parte num bloco de código separado, para copiar com um toque:
+Mostre primeiro em texto normal para revisão, com 3 opções de primeira linha (abordagens diferentes: pergunta, provocação, número). Depois que o criador aprovar, entregue em **dois blocos de código**, para copiar com um toque: o primeiro com a legenda e as hashtags no fim (é o que vai no campo de legenda do post), o segundo só com o comentário para fixar.
+
+Na revisão, use esta estrutura:
 
 ```
 PRIMEIRA LINHA (3 opções)

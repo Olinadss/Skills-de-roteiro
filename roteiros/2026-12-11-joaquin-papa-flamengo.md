@@ -45,3 +45,25 @@ O Flamengo não foi atrás de currículo. Foi atrás de um modelo. Se o elenco c
 - Curtidas / comentários / compartilhamentos / salvamentos:
 - Comentários que se repetiram:
 - O que melhorar:
+
+## Legenda
+
+```
+O Flamengo acertou ou errou com o Joaquín Papa? 🤔
+
+Saiu o técnico campeão brasileiro e chegou um uruguaio que fez história no Independiente del Valle: primeira tríplice coroa do clube.
+
+Pra mim é aposta, sim. Mas é aposta no mesmo modelo que deu certo com o Filipe Luís.
+
+Rubro-negro, você confia? Sim ou não 👇
+
+Manda pra quem ainda não sabe quem é o novo técnico do Flamengo.
+
+#Flamengo #JoaquinPapa #IndependienteDelValle #Brasileirão
+```
+
+**Comentário para fixar:**
+
+```
+Se o Papa não ganhar nada no primeiro semestre, o Flamengo deve ter paciência com ele?
+```
