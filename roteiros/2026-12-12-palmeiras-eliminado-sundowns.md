@@ -59,6 +59,28 @@ Ontem eu falei que o Palmeiras praticamente estava na final. Errei. E nunca fiqu
 - [TNH1: avião com 42 suítes](https://www.tnh1.com.br/noticia/nid/como-e-o-aviao-fretado-pelo-palmeiras-com-42-suites-e-camas/)
 - [Gazeta Esportiva: Vozinha x Espanha](https://www.gazetaesportiva.com/cabo-verde/vozinha-numeros-atuacao-historica-espanha-copa-do-mundo/)
 
+## Legenda
+
+```
+42 suítes no avião. Zero Mundial.
+
+Foram pro Catar no conforto e voltam sem final. O goleiro do Mamelodi pegou tudo, até nos pênaltis.
+
+Ontem eu falei que o Palmeiras praticamente estava na final. Nunca errei tão feliz.
+
+Palmeirense, ainda acredita no Mundial? Sim ou não 👇
+
+Manda pro teu amigo palmeirense. Ele vai adorar 🙃
+
+#Palmeiras #MamelodiSundowns #CopaIntercontinental #RonwenWilliams
+```
+
+**Comentário para fixar:**
+
+```
+Quem pega mais: o Vozinha ou o Ronwen Williams?
+```
+
 ## Resultado
 
 (preencher depois de postar)
