@@ -5,6 +5,7 @@
 - **Tese:** O Papa é uma aposta grande, mas é aposta no mesmo modelo que deu certo com o Filipe Luís.
 - **Duração estimada:** ~66s (~165 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Pra mim, o Papa pode ser o Filipe Luís do Flamengo
 
 ## Roteiro (só as falas)
 
