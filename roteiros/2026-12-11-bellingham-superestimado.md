@@ -5,6 +5,7 @@
 - **Tese:** As críticas ao Bellingham são desculpa pra não admitir o óbvio: ele é um dos melhores do mundo.
 - **Duração estimada:** ~60s (~150 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Bellingham some em jogo grande? Vamos falar sério
 
 ## Roteiro (só as falas)
 
