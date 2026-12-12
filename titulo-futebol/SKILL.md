@@ -17,7 +17,7 @@ O título do Shorts não decide se a pessoa para no feed (quem decide é o come�
 ## Regras
 
 1. **Lado no título.** Primeira pessoa ("Meu...", "Pra mim...", "Sou do Barça e...") ou uma tese afirmada. No canal, título em 1ª pessoa teve mediana de 2,15× as views do Short médio e 58% assistido. O público comenta para brigar com a opinião, então ela precisa estar ali.
-2. **Nome concreto.** Jogador, técnico, clube, competição. Nada de "o garoto", "esse jogador", "o sinal", "ninguém tá vendo". Mistério sem nome foi dos piores do canal ("O sinal que a CBF não tá vendo": 1 inscrito em 2.496 views).
+2. **Nome concreto.** Jogador, técnico, clube, competição. Nada de "o garoto", "esse jogador", "o sinal", "ninguém tá vendo". Mistério sem nome foi dos piores do canal ("O sinal que a CBF não tá vendo": 1 inscrito em 2.496 views). Se o protagonista ainda é pouco conhecido (técnico novo, garoto da base, contratação de fora), cite também o clube: "o Papa" sozinho não diz nada para quem rola o feed.
 3. **Pergunta só com aposta concreta.** "Era pra vermelho?" e "O Neymar vai salvar o Santos?" funcionaram porque têm um lance ou uma aposta. Pergunta genérica ("X virou dono do time?", "X é titular?") teve 41% assistido, o pior grupo.
 4. **Padrão que mais aparece nas boas versões:** nome + fato ou lado + virada curta. Ex.: "Só um técnico ganhou do Flick 3 vezes. E não é o do Real".
 5. **Curto.** Uma frase, cabe numa linha de celular (até cerca de 60 caracteres). Se precisar de duas frases, a segunda é a virada.
