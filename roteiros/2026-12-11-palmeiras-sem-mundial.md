@@ -41,11 +41,14 @@ E vamos combinar: o Palmeiras praticamente já está na final. É o Mamelodi Sun
 - Regancho com pista concreta ("a culpa é do próprio PSG"), não "vem comigo que eu te explico".
 - Final provocador ("praticamente já está na final"): gera comentário, mas o vídeo envelhece mal se o Palmeiras cair.
 
-## Resultado (preencher depois de postar)
+## Resultado (parcial, 12/12 à noite)
 
-- Link:
-- Views em 24h:
-- Retenção média / % que viu até o fim:
-- Curtidas / comentários / compartilhamentos / salvamentos:
-- Comentários que se repetiram:
-- O que melhorar:
+- Duração final: 0:59
+- Retenção: 57% aos 5s; estável em ~50% até ~0:30; ~15% até o fim
+- A queda para no 5º segundo, exatamente no regancho "a culpa é do próprio PSG"
+- Taxa de reels pulados: 30,1% (mais baixa que a média do perfil)
+- Curtidas 3,1% · comentários 0,5% · compartilhamentos 0,1% · repost 0,1% (todas abaixo da média do perfil)
+- Salvamentos 0,2% (acima da média do perfil)
+- Fontes: aba Reels 90,8% · Explorar 6,8% · Feed 2,3% · Perfil 0,1%
+- Views totais: (falta)
+- Leitura: gancho + regancho funcionaram; ponto fraco é o engajamento (comentários e compartilhamentos), não os primeiros segundos.
