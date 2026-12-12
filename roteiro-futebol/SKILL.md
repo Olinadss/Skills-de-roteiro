@@ -90,4 +90,4 @@ Os rótulos dos blocos seguem o arquivo do estilo. O criador grava só o texto, 
 
 Enquanto o roteiro está em revisão, entregue o texto normal (sem bloco de código), que é mais fácil de ler. **Só depois que o criador aprovar**, mande a versão final só com as falas (sem rótulos, um parágrafo por bloco) dentro de um bloco de código, para copiar com um toque, junto com o texto fixo da tela em outro bloco de código.
 
-Depois de entregar a versão final, use a skill `legenda-futebol` para escrever a legenda, o comentário para fixar e as hashtags, aproveitando a tese e o roteiro aprovados.
+Depois de entregar a versão final, use a skill `titulo-futebol` para o título do Shorts e a skill `legenda-futebol` para a legenda, o comentário para fixar e as hashtags, aproveitando a tese e o roteiro aprovados.
