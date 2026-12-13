@@ -5,6 +5,7 @@
 - **Tese:** O pênalti do Mbappé não é absurdo, mas o mergulho é. E ainda dizem que o Real não vence por causa da arbitragem.
 - **Duração estimada:** ~30s (~55 palavras faladas + ~8s de lances)
 - **Status:** aprovado
+- **Título (Shorts):** Só um foi pênalti: o do Mbappé ou o do Mamelodi?
 
 ## Roteiro (só as falas)
 
