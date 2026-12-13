@@ -5,6 +5,7 @@
 - **Tese:** A temporada do Raphinha é fora de série e consistente desde o Flick, mas passar Messi e Cristiano é muito difícil.
 - **Duração estimada:** ~58s (~145 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Acho difícil, mas o Raphinha pode passar Messi e Cristiano
 - **Origem:** gráfico da Sofascore (Raphinha 26/27 x Messi 11/12 x Cristiano 14/15) visto pelo criador.
 
 ## Roteiro (só as falas)
