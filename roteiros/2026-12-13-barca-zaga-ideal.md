@@ -59,6 +59,28 @@ Bastoni ou Schlotterbeck: qual você traria?
 - [Goal: Barcelona renew interest in Schlotterbeck](https://www.goal.com/en/news/barcelona-reportedly-step-up-pursuit-of-dortmund-star-despite-april-contract-extension/blt10b218abdf80df90)
 - [Fussballnationalmannschaft.net: Barça-Interesse abgekühlt](https://www.fussballnationalmannschaft.net/dfb-star-schlotterbeck-real-madrid-barcelona-wechsel-winter-123345379.html)
 
+## Legenda
+
+```
+O Barça precisa de zagueiro em janeiro? 🤔
+
+Contra o City, a defesa funcionou até com dois meias atacantes e o Rodri sozinho no meio.
+
+Mas Champions não se ganha com 11. Pra mim, sem um zagueiro de nome, uma lesão derruba tudo.
+
+Vai ao mercado ou confia no elenco? 👇
+
+Manda pro teu amigo culé.
+
+#Barcelona #FCBarcelona #ChampionsLeague #Bastoni #Schlotterbeck
+```
+
+**Comentário para fixar:**
+
+```
+Se o Cubarsí se machucar amanhã, quem entra no lugar dele?
+```
+
 ## Resultado (preencher depois de postar)
 
 - Link:
