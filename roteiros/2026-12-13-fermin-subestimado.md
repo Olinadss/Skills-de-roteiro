@@ -55,6 +55,26 @@ O garoto que saiu da terceira divisão hoje tem mais gol que o Bellingham. Só f
 - [SI: Chelsea faz proposta](https://www.si.com/soccer/fermin-lopez-chelsea-submit-formal-bid-barcelona-star)
 - [StatMuse](https://www.statmuse.com/fc/ask/fermin-lopez-vs-bellingham-stats-this-season)
 
+## Legenda
+
+```
+Recusou o Chelsea pelo Barça. E ninguém fala dele.
+
+Bellingham é craque, já defendi aqui. Mas o Fermín merece a mesma atenção, e a mesma régua.
+
+Pra montar o meio do seu time hoje, quem você leva: Fermín ou Bellingham? 👇
+
+Manda pro teu amigo madridista.
+
+#FerminLopez #Barcelona #Bellingham #LaLiga
+```
+
+**Comentário para fixar:**
+
+```
+Se o Fermín jogasse no Real, já estaria na lista da Bola de Ouro?
+```
+
 ## Resultado
 
 (preencher depois de postar)
