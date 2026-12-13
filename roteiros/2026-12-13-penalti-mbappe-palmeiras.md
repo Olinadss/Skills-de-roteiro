@@ -56,6 +56,28 @@ E ainda falam que o Real não vence por causa da arbitragem.
 - [Herqles: Mbappé penalti por empujón de Herrando](https://herqles.com/2026/12/13/mbappe-penalti-real-madrid-osasuna/)
 - [OKDiario: Quintero González pitó por un empujón de Herrando](https://okdiario.com/diariomadridista/real-madrid/mbappe-marca-suspense-penalti-que-quintero-gonzalez-pito-empujon-herrando-frances-21392791)
 
+## Legenda
+
+```
+Acertou de primeira qual foi marcado? 👀
+
+Não acho absurdo marcar o do Mbappé. O que me incomoda é o tamanho do mergulho.
+
+Enquanto isso, o do Palmeiras, numa semifinal, ficou sem nem uma revisão.
+
+Você acertou? Sim ou não 👇
+
+Manda pro teu amigo madridista.
+
+#Mbappe #RealMadrid #Palmeiras #Arbitragem #LaLiga
+```
+
+**Comentário para fixar:**
+
+```
+E o do Sosa: era pênalti ou não?
+```
+
 ## Resultado (preencher depois de postar)
 
 - Link:
