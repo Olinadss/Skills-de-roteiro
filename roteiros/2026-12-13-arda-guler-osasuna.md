@@ -52,6 +52,28 @@ Se o Real Madrid começa ganhando, dificilmente perde.
 - [Sapo: Real Madrid-Osasuna ao intervalo](https://sapo.pt/artigo/real-madrid-osasuna-ao-intervalo-mbappe-abre-o-marcador-1-0-6b1f05dbcbea75d6ed76f3e2)
 - [OhMyFootball: Mourinho at Real Madrid 2026-27](https://ohmyfootball.com/news/4030/mourinho-at-real-madrid-2026-27-record-results-and-arsenal-test)
 
+## Legenda
+
+```
+Mbappé, Vini, Bellingham… e o melhor foi o turco. 👀
+
+O Güler é o tipo de jogador que não aparece no melhor momento do jogo, mas está em todos os lances que importam.
+
+Pra mim, é o meia mais subestimado da Espanha hoje.
+
+Ele é titular absoluto do Real? Sim ou não 👇
+
+Manda pro madridista que ainda não dá valor pro Güler.
+
+#ArdaGuler #RealMadrid #Vinicius #LaLiga
+```
+
+**Comentário para fixar:**
+
+```
+E o gol do Vini: entra no top 3 da temporada ou não?
+```
+
 ## Resultado (preencher depois de postar)
 
 - Link:
