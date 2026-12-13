@@ -39,7 +39,7 @@ E ainda falam que o Real não vence por causa da arbitragem.
 - Lance do Mamelodi: indicado pelo criador, que viu o jogo; nenhuma matéria encontrada cita o lance [CHECAR no vídeo]
 - VAR não chamou o árbitro ao monitor em nenhum momento do jogo [OK, Portal do Palestra]
 - Pênalti do Mbappé por empurrão do Herrando, marcado por Quintero González e convertido [OK]
-- Data e placar de Real x Osasuna (matérias de 13/12) [CHECAR]
+- Real x Osasuna em 13/12, no Bernabéu; pênalti aos 23'; placar final 4 a 0 [OK data; placar CHECAR, fonte única OKDiario ao vivo]
 - "Semifinal de Mundial": oficialmente Copa Intercontinental [CHECAR; alternativa: "semifinal de Intercontinental"]
 - Não há análise oficial dizendo que o lance foi pênalti; o roteiro só compara (um marcado, outro não)
 
