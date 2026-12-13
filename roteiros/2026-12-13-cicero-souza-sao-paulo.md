@@ -5,6 +5,7 @@
 - **Tese:** O ex-dirigente do Palmeiras é um acerto, porque organizar o futebol é o que o São Paulo precisa num ano sem dinheiro.
 - **Duração estimada:** ~52s (~130 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Ganhou tudo no Palmeiras e agora vai comandar o São Paulo
 - **Tom:** cita o Palmeiras como currículo, sem provocação (parte da torcida está com o pé atrás).
 
 ## Roteiro (só as falas)
