@@ -5,6 +5,7 @@
 - **Tese:** O Barça pode ter achado a linha defensiva ideal, mas se um titular se machucar a Champions vai embora. Precisa de um zagueiro de nome em janeiro.
 - **Duração estimada:** ~45s (~115 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** O Barça achou a defesa ideal, mas sem zagueiro perde a Champions
 
 ## Roteiro (só as falas)
 
