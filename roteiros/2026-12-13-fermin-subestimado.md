@@ -5,6 +5,7 @@
 - **Tese:** Com os números do Fermín, qualquer estrela estaria em toda capa. Ele é subestimado porque não tem o nome nem o preço de estrela.
 - **Duração estimada:** ~65s (~160 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** O Fermín tem mais gol que o Bellingham. E ninguém fala
 - **Referências:** vídeo em espanhol "Fermín x Bellingham" (estrutura de números + concessão) e vídeo do Sule (bloco de história com virada). Só a estrutura, nenhuma frase.
 - **Ligação:** postar depois do vídeo do Bellingham (`2026-12-11-bellingham-superestimado.md`).
 
