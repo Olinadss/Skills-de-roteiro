@@ -55,6 +55,28 @@ Pra mim, foi um acerto. O São Paulo não precisa de alguém que gaste. Precisa 
 - [Lance: Palmeiras promove três funcionários](https://www.lance.com.br/palmeiras/palmeiras-promove-tres-funcionarios-para-repor-saida-de-cicero-souza.html)
 - [Nação Tricolor](https://nacaotricolor.com/noticias-do-sao-paulo/perto-do-sao-paulo/)
 
+## Legenda
+
+```
+O São Paulo acertou com o Cícero Souza? 🤔
+
+Sei que tem são-paulino com o pé atrás por ele ter vindo do Palmeiras. Mas o currículo fala por si.
+
+Pra mim, num ano sem dinheiro, organização vale mais que contratação.
+
+Tricolor, você confia nele? Sim ou não 👇
+
+Manda pro são-paulino que tá desconfiado.
+
+#SaoPaulo #SPFC #CiceroSouza #Tricolor
+```
+
+**Comentário para fixar:**
+
+```
+Qual deve ser a primeira missão dele: escolher o técnico, renovar o Lucas ou subir garotos da base?
+```
+
 ## Resultado
 
 (preencher depois de postar)
