@@ -4,7 +4,7 @@
 - **Estilo:** opinião categórica pós-jogo (Real Madrid 4 x 0 Osasuna)
 - **Tese:** Num time de galáticos, o melhor é o Arda Güler, um jogador subestimado. E o Real é o time que melhor joga em transição.
 - **Duração estimada:** ~45s (~115 palavras)
-- **Status:** aprovado
+- **Status:** postado (link e números pendentes)
 - **Título (Shorts):** Pra mim, o melhor do Real é o Güler
 - **Ligação:** mesmo jogo do vídeo dos pênaltis (`2026-12-13-penalti-mbappe-palmeiras.md`). Sugestão: postar este antes.
 
