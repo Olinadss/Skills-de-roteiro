@@ -53,6 +53,28 @@ Mas se tem alguém que pode, é esse Raphinha. E pra vocês, é possível?
 - [AllFootball: só o CR7 teve mais nos primeiros 17 jogos](https://www.allfootballapp.com/articles/6139994-raphinha-scores-22-goals-first-17)
 - [Flashscore: raio-x do Raphinha com o Flick](https://www.flashscore.com.br/noticias/futebol-laliga-raio-x-de-raphinha-no-barcelona-veja-a-evolucao-do-brasileiro-com-hansi-flick/SjnHmF7j/)
 
+## Legenda
+
+```
+O Raphinha passa o Messi e o Cristiano? 👀
+
+Fiz a conta: ele precisa de 1,3 gol por jogo até o fim do Espanhol. Hoje faz quase 1,4.
+
+Pra mim é muito difícil. O Cristiano também estava voando nessa altura e parou nos 48.
+
+Ele passa os 50 do Messi? Sim ou não 👇
+
+Manda pro teu amigo que ainda duvida do Raphinha.
+
+#Raphinha #Barcelona #LaLiga #Messi
+```
+
+**Comentário para fixar:**
+
+```
+Se o Raphinha quebrar o recorde, ele tem que ganhar a Bola de Ouro?
+```
+
 ## Resultado
 
 (preencher depois de postar)
