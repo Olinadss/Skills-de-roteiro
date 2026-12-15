@@ -4,7 +4,7 @@
 - **Estilo:** notícia com tese
 - **Tese:** Sem os pontas, o PSG já está oscilando, e o meme do "Palmeiras não tem Mundial" nunca correu tanto risco.
 - **Duração estimada:** ~68s (~170 palavras)
-- **Status:** aprovado, gravar e postar hoje
+- **Status:** postado (views totais pendentes)
 
 ## Roteiro (só as falas)
 
