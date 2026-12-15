@@ -28,6 +28,7 @@ Duas fontes guiam tudo:
 | Saiu uma notícia e o criador tem uma leitura dela | Notícia com tese | `estilos/noticia-com-tese.md` |
 | A notícia em si já é absurda ou engraçada | Humor | `estilos/humor.md` |
 | Apresentar jogador ou técnico que o público ainda não conhece | Perfil ancorado | `estilos/perfil-ancorado.md` |
+| Transferência ou decisão que quase aconteceu ("e se...") | E se | `estilos/e-se.md` |
 
 Na dúvida entre opinião e notícia: se o vídeo perde sentido daqui a uma semana, é notícia com tese.
 
