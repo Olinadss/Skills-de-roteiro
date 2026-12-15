@@ -4,7 +4,7 @@
 - **Estilo:** humor (provocação ao rival)
 - **Tese:** Dinheiro compra jogador e avião de luxo, mas não compra Mundial.
 - **Duração estimada:** ~60s (~150 palavras)
-- **Status:** descartado (não gravado; o assunto passou)
+- **Status:** postado em 12/12 (estava como descartado; ver analises/2026-12-15-cinco-reels.md)
 - **Continuação de:** `2026-12-11-palmeiras-sem-mundial.md` (no qual o criador disse que o Palmeiras "praticamente já está na final")
 
 ## Roteiro (só as falas)
