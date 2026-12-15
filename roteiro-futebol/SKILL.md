@@ -27,6 +27,7 @@ Duas fontes guiam tudo:
 | O criador tem uma posição forte sobre jogador, técnico ou clube, mesmo sem notícia do dia | Opinião categórica | `estilos/opiniao-categorica.md` |
 | Saiu uma notícia e o criador tem uma leitura dela | Notícia com tese | `estilos/noticia-com-tese.md` |
 | A notícia em si já é absurda ou engraçada | Humor | `estilos/humor.md` |
+| Apresentar jogador ou técnico que o público ainda não conhece | Perfil ancorado | `estilos/perfil-ancorado.md` |
 
 Na dúvida entre opinião e notícia: se o vídeo perde sentido daqui a uma semana, é notícia com tese.
 
