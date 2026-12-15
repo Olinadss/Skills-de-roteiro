@@ -36,7 +36,7 @@ Na dúvida entre opinião e notícia: se o vídeo perde sentido daqui a uma sema
 ## Regras gerais (valem para todo estilo)
 
 1. **A tese vem no primeiro segundo.** Sem "fala, galera", sem apresentação, sem "hoje eu vou falar sobre".
-2. **Gancho categórico ou de espanto.** Afirmação forte ("o único que...", "acabou", "não existe isso") ou pergunta que cria tensão. Nunca morno.
+2. **Gancho = alvo + motor + lacuna** (ver `gancho-futebol`). Nome que o público já conhece, uma tensão clara e algo específico a descobrir. Nunca morno.
 3. **A notícia é prova, não abertura.** Abra com a leitura do criador; o fato vem depois para sustentar.
 4. **Traga a objeção na voz do criador** ("Ah, mas fulano..."), e responda. Segura quem ia sair para comentar.
 5. **Compare lado a lado.** Dois jogadores, dois valores, antes e depois. O público conclui sozinho.
@@ -45,7 +45,7 @@ Na dúvida entre opinião e notícia: se o vídeo perde sentido daqui a uma sema
 8. **O final retoma o gancho e sobe o tom**, ou corta seco no último argumento para favorecer o loop. Nunca termine com resumo morno.
 9. **Pedido de comentário ou follow é opcional.** Se usar, uma pergunta curta de opinião no fim. A polêmica bem feita já gera comentário.
 10. **Tamanho:** cerca de 2,5 palavras por segundo. 35s ≈ 90 palavras; 60s ≈ 150; 90s ≈ 220.
-11. **Sempre 5 ganchos alternativos**, além do que está no roteiro. Cada um com uma abordagem diferente, indicada entre parênteses: categórico, pergunta, número/dado, confissão do criador (ex.: "como são-paulino..."), contraste/antes e depois, espanto. Nada de 5 variações da mesma frase. Todos precisam caber em até 5 segundos (cerca de 12 palavras) e funcionar com o resto do roteiro sem mudar nada.
+11. **Gancho pela skill `gancho-futebol`.** Antes de entregar, rode o processo dela: 6 ganchos (um por motor), nota pela rubrica, recomendado + reserva, 1º quadro e texto na tela. Nunca abra com agenda, placar, "eu"/sentimento, frase vaga ou elogio sem contra-alvo: são os tipos com mais pulados no perfil.
 
 ## Voz (resumo; detalhes em `referencias/voz.md`)
 
