@@ -67,3 +67,25 @@ Pra mim, vale trazer os três. Mas se for pra escolher um, fico com o Willian Ma
 - [Diário do Nordeste: venda do Willian Machado](https://diariodonordeste.verdesmares.com.br/jogada/veja-por-quanto-o-ceara-vendeu-willian-machado-ao-mirassol-1.3724330)
 - [FotMob: Willian Machado](https://www.fotmob.com/pt-BR/players/1379296)
 - [NetVasco: Denilson](https://www.netvasco.com.br/n/388890/denilson-do-mirassol-sobre-jogo-contra-o-vasco-eles-tem-que-se-preocupar-com-nos)
+
+## Legenda
+
+```
+O reforço do Guanaes já tá pronto. No Mirassol. 👀
+
+Igor Formiga, Willian Machado e Denilson já sabem jogar do jeito que ele quer. Sem adaptação, sem pré-temporada perdida.
+
+Pra mim, vale trazer os três. Mas se for um só, é o Willian Machado: a zaga é um dos maiores problemas do São Paulo.
+
+Qual você traria primeiro? 👇
+
+Manda pro teu amigo são-paulino.
+
+#SaoPaulo #SPFC #RafaelGuanaes #Mirassol #MercadoDaBola
+```
+
+**Comentário para fixar:**
+
+```
+Formiga, Willian Machado ou Denilson: quem chega primeiro no Morumbis?
+```
