@@ -77,3 +77,25 @@ Por isso, pra mim, o Guanaes vai ser a melhor contratação do São Paulo. E no 
 - [Band: quem saiu do Mirassol](https://www.band.com.br/esportes/desmanche-no-mirassol-veja-quem-saiu-do-time-202512190006)
 - [Gazeta Esportiva: Mirassol anuncia saída de Guanaes](https://www.gazetaesportiva.com/?p=3898624)
 - [Flashscore: São Paulo encaminha Guanaes](https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-sao-paulo-encaminha-contratacao-de-rafael-guanaes-ex-mirassol-para-2027/rJGWH5La/)
+
+## Legenda
+
+```
+Melhor que qualquer reforço? 🤔
+
+Em 2025, o Guanaes pegou um Mirassol estreante e terminou em 4º, com o terceiro melhor ataque do Brasileirão.
+
+Em 2026 saíram dez jogadores e o time sofreu. Pra mim, a ideia não mudou, mudou o elenco. E elenco o São Paulo tem.
+
+Vai dar certo ou não? 👇
+
+Manda pro teu amigo são-paulino.
+
+#SaoPaulo #SPFC #RafaelGuanaes #Mirassol #Brasileirao
+```
+
+**Comentário para fixar:**
+
+```
+Na lateral do Guanaes: Lucas Ramon ou Pedro Lima?
+```
