@@ -57,3 +57,25 @@ Por isso, pra mim, o Endrick tá certo em pedir pra sair. Só demorou.
 - [beIN Sports: 7 jogos e 141 minutos](https://beinsports.com.tr/haber/real-madridin-yildizi-transfer-icin-gemileri-yakti-ne-olacaksa-olsun)
 - [Futdados: Endrick no Lyon](https://futdados.com/endrick-gols-assistencias/)
 - [Correio: opção de recompra](https://www.correio24horas.com.br/esportes/endrick-pode-deixar-o-real-madrid-com-opcao-de-retorno-de-r-490-milhoes-1226)
+
+## Legenda
+
+```
+No Lyon, titular. No Real, 141 minutos. 👀
+
+O Endrick pediu pra sair, e pra mim tá certo. O erro foi ter esperado tanto: com o Mbappé lá, não vale a pena ficar.
+
+E o Real não segura quem não quer ficar.
+
+Ele tá certo ou devia esperar mais? 👇
+
+Manda pro teu amigo que ainda acredita no Endrick no Real.
+
+#Endrick #RealMadrid #Milan #Mbappe #LaLiga
+```
+
+**Comentário para fixar:**
+
+```
+Se você fosse o Endrick: Milan agora ou esperar uma chance no Real?
+```
