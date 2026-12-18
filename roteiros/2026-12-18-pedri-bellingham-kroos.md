@@ -60,3 +60,25 @@ Então, se quem prefere o Pedri não entende de futebol, o Kroos também não en
 - [World Soccer Talk: Kroos e o Pedri](https://worldsoccertalk.com/news/real-madrid-legend-toni-kroos-snubs-yamal-lewandowski-and-raphinha-names-barcelonas-most-important-player)
 - [Maxifoot: Pedri, le meilleur pour Kroos](https://www.maxifoot.fr/barca/pedri-le-meilleur-pour-kroos-foot-433253.htm)
 - [All Football: Kroos sobre o Bellingham](https://m.allfootballapp.com/news/La-Liga/Kroos-Bellingham-is-one-of-the-worlds-most-complete-midfielders-and-the-best-when-in-form/5511133)
+
+## Legenda
+
+```
+5 segundos ou 90 minutos? ⏱️
+
+O Kroos já disse que o Pedri é o melhor meia do mundo. E pra mim ele tem razão: o Bellingham decide um lance, o Pedri faz o time inteiro jogar.
+
+O problema é que prêmio só lembra dos 5 segundos.
+
+Você fica com qual? 👇
+
+Manda pro teu amigo madridista que jura que o Bellingham é melhor.
+
+#Pedri #Bellingham #ToniKroos #Barcelona #RealMadrid
+```
+
+**Comentário para fixar:**
+
+```
+Se o Kroos prefere o Pedri, quem tá errado: o Kroos ou você?
+```
