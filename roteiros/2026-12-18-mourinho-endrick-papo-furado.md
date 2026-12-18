@@ -56,3 +56,25 @@ O Endrick precisa de minutos. Com o Mbappé lá, não vai ter espaço. Tem que s
 - Foto e post do Romano juntos em um vídeo só.
 - Opinião do criador: papo furado para convencer a ficar; Endrick precisa de minutos e tem que sair.
 - Gancho sem "pra mim" na primeira frase (dados do perfil: abertura em 1ª pessoa tem mais pulados).
+
+## Legenda
+
+```
+Abraço no Natal e "eu amo o Endrick". Mas e os minutos? 🤔
+
+O Mourinho diz que o Endrick é o substituto direto do Mbappé. Só que o Mbappé quer jogar tudo: artilharia, Bola de Ouro.
+
+Pra mim, isso é conversa pra ele ficar. O Endrick precisa jogar. Tem que sair.
+
+Fica ou sai? 👇
+
+Manda pro teu amigo que acha que o Endrick ainda vai estourar no Real.
+
+#Endrick #Mourinho #RealMadrid #Mbappe #FabrizioRomano
+```
+
+**Comentário para fixar:**
+
+```
+Se você fosse o Endrick, acreditava no Mourinho ou pegava a primeira proposta?
+```
