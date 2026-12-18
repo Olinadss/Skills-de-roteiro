@@ -71,3 +71,25 @@ Prova de que ir pro maior clube do mundo nem sempre faz você ser reconhecido co
 - [BBC via Shango: terceira opção](https://www.shango.media/bbc-third-choice-inside-alexander-arnolds-struggles-in-madrid-12006806)
 - [SI: sem saída em janeiro](https://www.si.com/soccer/real-madrid-trent-alexander-arnold-solidify-position-january-transfer-report)
 - [SI: Mourinho e o Valverde na lateral](https://www.si.com/soccer/jose-mourinho-delivers-another-blow-trent-alexander-arnold-future-real-madrid)
+
+## Legenda
+
+```
+De melhor lateral do mundo a terceira opção. O que aconteceu? 🔍
+
+Lesões, um técnico que quer lateral que defende e uma fila com Valverde e Dumfries na frente.
+
+Pra mim, ele errou em sair do Liverpool. E já tem gente falando em volta.
+
+Qual desses motivos pesou mais? 👇
+
+Manda pro teu amigo que torce pro Liverpool.
+
+#AlexanderArnold #RealMadrid #Liverpool #Mourinho #LaLiga
+```
+
+**Comentário para fixar:**
+
+```
+Se ele voltasse pro Liverpool amanhã, a torcida aceitava?
+```
