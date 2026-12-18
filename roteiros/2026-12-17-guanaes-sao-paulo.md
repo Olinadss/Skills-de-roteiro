@@ -6,6 +6,7 @@
 - **Gancho:** tese que divide (gancho-futebol, 9/12; escolhido pelo criador)
 - **Duração estimada:** ~55s (~140 palavras)
 - **Status:** aprovado (postar só depois do anúncio oficial do São Paulo)
+- **Título (Shorts):** Guanaes vai ser a melhor contratação do São Paulo pra 2027
 
 ## Roteiro (só as falas)
 
