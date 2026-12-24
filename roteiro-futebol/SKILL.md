@@ -46,6 +46,11 @@ Na dúvida entre opinião e notícia: se o vídeo perde sentido daqui a uma sema
 9. **Pedido de comentário ou follow é opcional.** Se usar, uma pergunta curta de opinião no fim. A polêmica bem feita já gera comentário.
 10. **Tamanho:** cerca de 2,5 palavras por segundo. 35s ≈ 90 palavras; 60s ≈ 150; 90s ≈ 220.
 11. **Gancho pela skill `gancho-futebol`.** Antes de entregar, rode o processo dela: 6 ganchos (um por motor), nota pela rubrica, recomendado + reserva, 1º quadro e texto na tela. Nunca abra com agenda, placar, "eu"/sentimento, frase vaga ou elogio sem contra-alvo: são os tipos com mais pulados no perfil.
+12. **Do 4º ao 8º segundo vem a tese ou o que está em jogo, nunca contexto.** Explicação tática, citação longa ("Segundo o Fabrizio Romano, o Mourinho disse que…") ou histórico vão depois dos 8s, em frases curtas. Sem pausa depois de frase curta antes dos 8s.
+13. **Número e escalação vão na tela, não na fala.** A fala diz o que o número significa.
+14. **Quando o tema permite, prometa uma lista e numere** ("São três jogadores…", "primeiro", "segundo", "terceiro"). Cada número abre uma lacuna nova. Foi o formato do maior vídeo do perfil (3 do Mirassol, 36,7 mil views, 22% de pulados), e a capa repetia o número.
+15. **A pergunta de escolha tem dois ou três nomes concretos** e vai no meio (~15–20s) ou no fecho, ligada à opinião do criador ("Qual você traria primeiro?", "Bastoni ou Schlotterbeck?"). Pergunta genérica não gera comentário.
+16. **Não mude de assunto no meio** e **não repita o mesmo jogador em menos de 48h**: o 2º vídeo seguido do Endrick e o 3º do Bellingham em 4 dias ficaram sem seguidores novos.
 
 ## Voz (resumo; detalhes em `referencias/voz.md`)
 

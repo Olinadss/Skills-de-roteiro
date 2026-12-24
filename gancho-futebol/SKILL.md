@@ -21,7 +21,7 @@ Todo gancho que funcionou tem as três peças, e as duas primeiras cabem no prim
 
 | Motor | Pulados no perfil | Montagem | Exemplo do perfil |
 |---|---|---|---|
-| Redirecionamento | 31% | "Esquece X. Olha Y." / "Não é X, é Y." / "Todo mundo olha X, mas..." | "Esquece o Yamal. Olha o Xavi Espart." (18,7 mil) |
+| Redirecionamento | 31% | "Esquece X. Olha Y." / "Não é X, é Y." / "Todo mundo olha X, mas..." | "O melhor reforço pro Guanaes no São Paulo não é nome de grife. Tá no time que ele acabou de deixar." (36,7 mil, 22% de pulados, maior do perfil); "Esquece o Yamal. Olha o Xavi Espart." (18,7 mil) |
 | Tese que divide | 32% | Veredito sobre um nome que metade discorda. Com "pra mim" ou sem. | "Ninguém quer admitir, mas o Madrid do Mourinho joga meio jogo." |
 | Paradoxo / fato que não fecha | 33% | Dois fatos que brigam entre si, de preferência com número. | "Ainda não fez um gol. E já é o reforço perfeito desse Barça." (9,1 mil) |
 | Conduta / treta | 34% | Alguém nomeado fez algo que dá para julgar. | "Cristiano chamou ele de mentiroso. Agora ele fala." (13,8 mil, 18% de pulados) |
@@ -37,7 +37,7 @@ Todo gancho que funcionou tem as três peças, e as duas primeiras cabem no prim
 | Agenda, prévia, placar, previsão ("Inter e Corinthians: quem perder, se complica") | 42% | Informação que qualquer perfil dá; ninguém para descobrir. 22 Reels, nenhum passou de 2x. |
 | Sentimento do torcedor / "eu" ("Eu quero o Ceni de volta", "A pontada é a mesma pra todo são-paulino") | 43% | Fala do criador antes de dar motivo para o público se importar. |
 | Vago ou frase de efeito ("60 mil pessoas pagaram pra ver isso", "Final não se joga") | 42% | Sem nome, o cérebro não acha onde se prender. |
-| Elogio sem contra-alvo ("Respeitem o Raphinha. Hoje ele é o melhor do mundo") | 43% | Não tem lado para discordar nem lacuna. |
+| Elogio sem contra-alvo ("Respeitem o Raphinha. Hoje ele é o melhor do mundo"; "O Guanaes vai ser a melhor contratação do São Paulo", 41,7%) | 43% | Não tem lado para discordar nem lacuna. |
 | Pergunta aberta ("O Flamengo acertou ou errou com o Papa?") | 38% | A pergunta só funciona quando vem depois de um fato que cria a dúvida. |
 | Bordão de outro criador ("Você tem noção da...", "Conheça sua história") | — | Não é da voz do Danilo. |
 
@@ -80,6 +80,10 @@ RESERVA: <n>
 TEXTO NA TELA: <até 6 palavras>
 FATOS: <lista com [OK]/[CHECAR]>
 ```
+
+## A segunda frase (4–8s)
+
+O gancho não termina na 1ª frase. A 2ª frase, até os 8s, entrega a tese ou o que está em jogo. Se ela for explicação ("dá pra ver isso só olhando como o time dele sai jogando"), a curva cai em degrau: o vídeo do Guanaes perdeu metade do público em 5s. Avalie as duas frases juntas na rubrica.
 
 ## Depois de postar
 
