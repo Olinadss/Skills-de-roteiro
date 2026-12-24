@@ -50,7 +50,7 @@ Na dúvida entre opinião e notícia: se o vídeo perde sentido daqui a uma sema
 13. **Número e escalação vão na tela, não na fala.** A fala diz o que o número significa.
 14. **Quando o tema permite, prometa uma lista e numere** ("São três jogadores…", "primeiro", "segundo", "terceiro"). Cada número abre uma lacuna nova. Foi o formato do maior vídeo do perfil (3 do Mirassol, 36,7 mil views, 22% de pulados), e a capa repetia o número.
 15. **A pergunta de escolha tem dois ou três nomes concretos** e vai no meio (~15–20s) ou no fecho, ligada à opinião do criador ("Qual você traria primeiro?", "Bastoni ou Schlotterbeck?"). Pergunta genérica não gera comentário.
-16. **Não mude de assunto no meio** e **não repita o mesmo jogador em menos de 48h**: o 2º vídeo seguido do Endrick e o 3º do Bellingham em 4 dias ficaram sem seguidores novos.
+16. **Não mude de assunto no meio** e **não faça o 3º vídeo do mesmo jogador na mesma semana**: o 3º do Bellingham em 4 dias teve 51,5% de pulados e um terço das views. Dois seguidos (Endrick, 18 e 19/12) não derrubaram.
 
 ## Voz (resumo; detalhes em `referencias/voz.md`)
 
