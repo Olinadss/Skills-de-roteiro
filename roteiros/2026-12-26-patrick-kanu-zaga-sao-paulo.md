@@ -6,6 +6,7 @@
 - **Gancho:** paradoxo (economizar e sair no lucro)
 - **Duração estimada:** ~48s (~125 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** São Paulo economiza 1 milhão por mês e ainda ganha uma zaga nova
 - **Substitui:** rascunho "Patrick: o zagueiro que o Guanaes pediu" (18/12)
 
 ## Roteiro (só as falas)
