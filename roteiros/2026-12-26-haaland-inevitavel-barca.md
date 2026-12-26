@@ -51,4 +51,22 @@ Edição: replay do gol de hoje no fundo do gancho (0-4s).
 
 ## Legenda
 
-(em revisão)
+```
+Se tem jogo do City, tem gol dele. 🤖
+
+16 gols em 17 jogos nessa Premier League. Hoje, contra o Newcastle, um toque e já tava na cara do gol.
+
+Pra mim, não tem centroavante no mundo que chegue perto. E fico imaginando ele no Barça: o encaixe não é imediato, mas o gol compensa.
+
+Haaland no Barça: daria certo ou não? 👇
+
+Manda pro teu amigo culé que sonha com o Haaland no Camp Nou.
+
+#Haaland #ManCity #Barcelona #PremierLeague #BoxingDay
+```
+
+**Comentário para fixar:**
+
+```
+Haaland ou Mbappé: quem é o melhor centroavante do mundo hoje?
+```
