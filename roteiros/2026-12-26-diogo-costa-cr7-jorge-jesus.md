@@ -6,6 +6,7 @@
 - **Gancho:** conduta/treta com alvo Cristiano + frase concreta do goleiro
 - **Duração estimada:** ~50s (~130 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** "A energia não estava boa": goleiro de Portugal expõe climão entre Cristiano e Jorge Jesus
 
 ## Roteiro (só as falas)
 
