@@ -58,4 +58,22 @@ Carlos Alberto ou Hazard: quem viajou mais? Comenta aí.
 
 ## Legenda
 
-(em revisão)
+```
+Aposentou e virou craque? 🤔
+
+O Hazard disse que, em futebol puro, o Cristiano não era melhor que ele. E o Carlos Alberto, que jogou mais que o De Bruyne.
+
+Pra mim, é patético. A carreira mostra tudo.
+
+Carlos Alberto ou Hazard: quem viajou mais? 👇
+
+Manda pro teu amigo que diz que jogava mais que todo mundo na pelada.
+
+#Hazard #CarlosAlberto #DeBruyne #CristianoRonaldo #Futebol
+```
+
+**Comentário para fixar:**
+
+```
+Qual outro ex-jogador você acha que se acha mais do que jogou?
+```
