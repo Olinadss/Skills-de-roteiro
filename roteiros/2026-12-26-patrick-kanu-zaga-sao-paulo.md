@@ -62,4 +62,22 @@ Patrick ou Kanu: qual chega melhor? Comenta aí.
 
 ## Legenda
 
-(em revisão)
+```
+Um milhão a menos por mês. E uma zaga que se completa. 💰
+
+Saem Arboleda e Tolói. Chegam Patrick, canhoto e campeão da Série B, e Kanu, destro e com ótimas temporadas no Bahia.
+
+O medo são as lesões. Mas o lado bom é que a diretoria tá seguindo o plano.
+
+Patrick ou Kanu: qual chega melhor? 👇
+
+Manda pro teu amigo são-paulino.
+
+#SaoPaulo #SPFC #MercadoDaBola #RafaelGuanaes #Brasileirao
+```
+
+**Comentário para fixar:**
+
+```
+Com Patrick e Kanu, a zaga do São Paulo resolve ou ainda falta um nome?
+```
