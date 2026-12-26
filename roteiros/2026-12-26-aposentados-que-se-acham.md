@@ -6,6 +6,7 @@
 - **Gancho:** tese que divide (gancho-futebol, opção 3, escolhida pelo criador), com o Hazard entrando antes dos 4s como alvo
 - **Duração estimada:** ~50s (~130 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Hazard melhor que o Cristiano? Carlos Alberto melhor que o De Bruyne?
 
 ## Roteiro (só as falas)
 
