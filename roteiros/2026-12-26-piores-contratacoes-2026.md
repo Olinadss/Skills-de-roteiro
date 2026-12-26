@@ -6,6 +6,7 @@
 - **Gancho:** paradoxo com número (custo por gol), resolvido só no 1º lugar
 - **Duração estimada:** ~60s (~155 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** As 5 piores contratações do futebol brasileiro em 2026
 
 ## Roteiro (só as falas)
 
