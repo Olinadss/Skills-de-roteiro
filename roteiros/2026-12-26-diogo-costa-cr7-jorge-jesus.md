@@ -58,4 +58,22 @@ Cristiano volta pra seleção ou Portugal segue sem ele? Comenta aí.
 
 ## Legenda
 
-(em revisão)
+```
+"A energia não estava boa." 😬
+
+O Diogo Costa, goleiro de Portugal, estava lá quando o Cristiano rompeu com o Jorge Jesus. E disse que é impensável falar que Portugal ficou melhor sem ele.
+
+Pra mim, isso mostra o maior problema do Jesus: o vestiário. E o Cristiano merece voltar, nem que seja pra uma despedida.
+
+Volta ou Portugal segue sem ele? 👇
+
+Manda pro teu amigo que defende o Jorge Jesus em tudo.
+
+#CristianoRonaldo #JorgeJesus #Portugal #DiogoCosta #CR7
+```
+
+**Comentário para fixar:**
+
+```
+Se você fosse o Jorge Jesus, chamava o Cristiano de volta?
+```
