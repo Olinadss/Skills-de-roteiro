@@ -62,4 +62,26 @@ Tetê ou Valencia: qual foi a pior? Comenta aí.
 
 ## Legenda
 
-(em revisão)
+```
+Mais de R$ 12 milhões por gol. 💸
+
+As 5 piores contratações do futebol brasileiro em 2026:
+
+5. Lingard (Corinthians)
+4. Victor Sá (São Paulo)
+3. Valencia (Flamengo)
+2. Castillo (Fluminense)
+1. Tetê (Grêmio)
+
+Tetê ou Valencia: qual foi a pior? 👇
+
+Manda pro teu amigo que defendeu alguma dessas contratações.
+
+#MercadoDaBola #Brasileirao #Gremio #Flamengo #Fluminense
+```
+
+**Comentário para fixar:**
+
+```
+Faltou alguma contratação nessa lista? Fala qual 👇
+```
