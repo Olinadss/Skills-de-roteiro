@@ -6,6 +6,7 @@
 - **Gancho:** redirecionamento (versão do criador, nota 10/12)
 - **Duração estimada:** ~50s (~140 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Até o Maradona aparece na série nova de Harry Potter
 
 ## Roteiro (só as falas)
 
