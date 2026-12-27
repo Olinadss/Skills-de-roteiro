@@ -6,6 +6,7 @@
 - **Gancho:** tese que divide (gancho-futebol, opção 2, escolhida pelo criador)
 - **Duração estimada:** ~50s (~135 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Hoje não existe centroavante no mundo que chegue perto do Haaland
 
 ## Roteiro (só as falas)
 
