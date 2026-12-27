@@ -58,4 +58,22 @@ Imagens: frames da série ou o vídeo oficial do Messi; não usar a arte do carr
 
 ## Legenda
 
-(em revisão)
+```
+Até o Maradona aparece em Harry Potter. ⚡⚽
+
+Bola da Copa de 78, figurinha do Maradona, pôster do West Ham e o Messi na Grifinória.
+
+Curioso uma série inglesa com tanta Argentina, né? Logo depois das Malvinas e do gol de mão de 86. 👀
+
+O Messi foi escalado na Grifinória. E o Cristiano, seria da Sonserina? 👇
+
+Manda pro teu amigo que é fã de Harry Potter e de futebol.
+
+#HarryPotter #Maradona #Messi #HBOMax #Futebol
+```
+
+**Comentário para fixar:**
+
+```
+Qual jogador você colocaria na Sonserina? 🐍
+```
