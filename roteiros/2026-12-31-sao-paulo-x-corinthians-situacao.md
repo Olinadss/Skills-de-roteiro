@@ -6,6 +6,7 @@
 - **Gancho:** redirecionamento (frase do criador, nota 10/12)
 - **Duração estimada:** ~55s (~155 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Se você acha o São Paulo ruim, espera ver o Corinthians
 
 ## Roteiro (só as falas)
 
