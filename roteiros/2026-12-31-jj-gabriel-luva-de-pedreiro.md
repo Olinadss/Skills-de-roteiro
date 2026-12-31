@@ -6,6 +6,7 @@
 - **Gancho:** humor/paradoxo com âncora famosa (Luva de Pedreiro)
 - **Duração estimada:** ~50s (~130 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Pra mim, a diferença do JJ Gabriel pro Luva é o empresário
 
 ## Roteiro (só as falas)
 
