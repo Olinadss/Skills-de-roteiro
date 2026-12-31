@@ -62,4 +62,22 @@ Se postar em 01/01: trocar "acabam hoje" por "acabaram ontem" e "hoje, último d
 
 ## Legenda
 
-(em revisão)
+```
+Se você acha o São Paulo ruim, olha o Corinthians. 😬
+
+Quase R$ 3 bilhões de dívida, transfer ban que impede registrar reforço e nove contratos acabando hoje. Inclusive o do Kaio César, que pra mim praticamente salvou o time do rebaixamento.
+
+O São Paulo também deve, mas pelo menos tá contratando.
+
+Quem chega pior em 2027: São Paulo ou Corinthians? 👇
+
+Manda pro teu amigo corintiano.
+
+#Corinthians #SaoPaulo #SPFC #MercadoDaBola #Brasileirao
+```
+
+**Comentário para fixar:**
+
+```
+Corintiano, o Kaio César fica ou não fica em 2027?
+```
