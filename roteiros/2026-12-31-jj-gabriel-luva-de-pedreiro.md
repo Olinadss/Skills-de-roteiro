@@ -53,3 +53,27 @@ Pra mim, o JJ Gabriel pode até virar craque. Mas hoje ele tem mais vídeo de de
 ## Decisões da revisão
 
 - Áudio original chamava o jogador de "mala" e comparava com Cristiano e Messi sem vídeo de apresentação (falso: CR7 foi apresentado no Bernabéu em 2009). Cortado: crítica vai para o personagem montado em volta do garoto, não para ele.
+
+## Legenda
+
+```
+Fez despedida de lenda sem ter jogado pelo United.
+
+Talento ele tem. O gol driblando três na área não foi à toa.
+
+Mas pra mim o problema não é o moleque. É quem tá vendendo ele como estrela antes da estreia.
+
+Daqui a 5 anos, o JJ Gabriel vai estar no profissional do Real: sim ou não?
+
+Manda pro teu amigo madridista que já tá chamando ele de novo Messi.
+
+#JJGabriel #RealMadrid #ManchesterUnited #MercadoDaBola
+```
+
+**Comentário para fixar:**
+
+```
+Quem você acha que tá por trás desse personagem: o empresário ou a família?
+```
+
+Fato da legenda fora do roteiro: gol driblando três na área, origem do apelido "Kid Messi" [OK, Goal].
