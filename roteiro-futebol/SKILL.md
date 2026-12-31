@@ -112,3 +112,4 @@ Depois da aprovação, siga esta sequência, sem esperar o criador pedir:
 1. Entregue as falas e o texto da tela em código (acima).
 2. Na mesma resposta, use a skill `legenda-futebol` e mande a legenda para revisão.
 3. Quando a legenda for aprovada, use a skill `titulo-futebol` e mande os títulos.
+4. Quando o título for escolhido, **salve no Notion sem esperar o criador pedir**: uma página privada chamada `Roteiro: <gancho> (<AAAA-MM-DD>)`, no mesmo formato das anteriores (ex.: "Roteiro: Se acha o São Paulo ruim, olha o Corinthians"). No topo vêm o título do Shorts, o status com a duração e o estilo, e a tese. Depois, nesta ordem: Falas, Texto na tela, Conferir (os itens [CHECAR]), Legenda, Comentário para fixar e Fontes, cada texto de copiar em bloco de código. Mande o link na resposta. O card na base **Vídeos** só é criado depois de postar, quando houver números.
