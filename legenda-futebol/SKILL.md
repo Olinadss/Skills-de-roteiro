@@ -23,6 +23,7 @@ O roteiro segura a atenção. A legenda tem outro trabalho: **fazer a pessoa com
 6. **Comentário para fixar:** uma segunda pergunta ou uma opinião curta do criador, diferente da pergunta da legenda. Serve para puxar as primeiras respostas e dar assunto para discussão.
 7. **De 3 a 5 hashtags do assunto:** clube, jogador ou técnico, competição. Nada de #futebol #viral #fyp em lista longa.
 8. **Emoji com moderação:** de 1 a 3 no total, só onde reforça o tom (😂 zoeira, 👀 polêmica, 🤔 dúvida).
+9. **Uma legenda só para todas as plataformas** (Instagram, TikTok e YouTube Shorts). Não mande versão separada para o Instagram. Se o criador pedir "pro Instagram", diga que é a mesma já aprovada, sem reenviar. O `#shorts` vai só no título do Shorts, nunca na legenda.
 
 ## O que não fazer
 
