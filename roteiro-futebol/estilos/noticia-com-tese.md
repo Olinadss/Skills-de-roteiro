@@ -1,6 +1,6 @@
 # Estilo: notícia com tese
 
-Saiu uma notícia e o criador tem uma leitura dela. O vídeo não informa a notícia: usa a notícia para provar uma tese. Duração ideal: **50 a 80s** (125 a 200 palavras).
+Saiu uma notícia e o criador tem uma leitura dela. O vídeo não informa a notícia: usa a notícia para provar uma tese. Duração ideal: **40 a 55s** (100 a 140 palavras), teto de 60s.
 
 Base: vídeos 1, 2, 3, 4, 6 e 8 do raio-x.
 
@@ -9,11 +9,11 @@ Base: vídeos 1, 2, 3, 4, 6 e 8 do raio-x.
 | Bloco | Tempo | O que faz |
 |---|---|---|
 | GANCHO | 0–5s | A leitura do criador, exagerada ou categórica. Não é a manchete. Ex.: "Só existe uma solução, e não é essa que estão falando." |
-| FATO | 5–15s | A notícia em uma ou duas frases, já com conflito (quem ganhou, quem perdeu, quem decidiu). |
-| OBJEÇÃO | 15–25s | A opinião que o público já tem, na voz do criador, e por que ela não basta. |
-| CONTEXTO | 25–40s | Mudar a pergunta: mostrar o que ninguém está olhando. |
-| PROVA | 40–60s | Comparação lado a lado com número (valores, escalações, pontos) ou com outro esporte. |
-| FINAL | último trecho | Retomar o gancho e subir a aposta. Opcional: uma pergunta curta de sim ou não. |
+| DÍVIDA + FATO | 3–12s | A segunda frase abre uma dívida (promete quantos, solta a fala de alguém, piora a história). A notícia entra em meia frase, já com conflito. Nada de placar, data, local ou currículo aqui. |
+| OBJEÇÃO | 12–22s | A opinião que o público já tem, na voz do criador, e por que ela não basta. |
+| CONTEXTO | 22–32s | Mudar a pergunta: mostrar o que ninguém está olhando. |
+| PROVA | 32–45s | Comparação lado a lado com número (valores, escalações, pontos) ou com outro esporte. |
+| FINAL | 45–55s | Veredito com "eu", pergunta de escolha e, na última frase, o pedido de seguir com o próximo vídeo (dia e assunto). |
 
 ## Na voz do criador
 

@@ -9,11 +9,11 @@ Base: bernardo.central, joia da La Masia (1:58, encurtado para o tamanho do Dani
 | Bloco | Tempo | Palavras | O que faz |
 |---|---|---|---|
 | GANCHO + ÂNCORA | 0–4s | ~10 | Veredito sobre a pessoa ligado a um nome forte na mesma frase. Ex. de forma: "[desconhecido] é o próximo [famoso]" ou "[clube] foi buscar o [famoso] de [lugar]". Nunca "Quem é [nome]?". |
-| PROVA DE AGORA | 4–10s | ~15 | O que ele está fazendo neste momento: jogo, torneio ou título recente, com um número. |
+| PROVA DE AGORA | 4–10s | ~15 | A dívida: o fato mais surpreendente dele, não o currículo. Ex.: "Em 2022 ele jogava a terceira divisão." Número em sequência vai para a tela. |
 | HISTÓRIA | 10–30s | ~50 | Só 3 passos, cada um com ano ou idade: de onde veio, a virada, onde está hoje. Corta o resto. |
 | VIRADA | 30–38s | ~20 | "Mas ele não é igual ao [famoso]": a diferença, ou o risco. Aqui entra a opinião do Danilo. |
-| PROVA FORTE | 38–50s | ~30 | O melhor número ou fato, guardado para cá. Se for testar pedido de seguir no meio, ele vem logo antes deste bloco, anunciando que o melhor dado ainda vem. |
-| FECHO | últimos 3–5s | ~10 | Retoma o gancho com o veredito do Danilo e dá um motivo para salvar ou compartilhar ("guarda esse nome"). Opcional: pergunta curta de sim ou não. |
+| PROVA FORTE | 38–50s | ~30 | O segundo melhor fato. O melhor não fica guardado: vai para a PROVA DE AGORA (em dezembro, a terceira divisão do Fermín só aos 15s derrubou o vídeo). Sem pedido de seguir no meio. |
+| FECHO | últimos 3–5s | ~10 | Retoma o gancho com o veredito do Danilo e dá um motivo para salvar ou compartilhar ("guarda esse nome"). Depois, na última frase, o pedido de seguir com o próximo vídeo (dia e assunto). |
 
 ## Cuidados
 

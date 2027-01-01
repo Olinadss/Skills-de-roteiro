@@ -20,7 +20,7 @@ Base: bernardo.central, Neymar no City (2:50, encurtado para o tamanho do Danilo
 - Todo fato da época precisa de checagem (datas, placares, quem eliminou quem). O cenário é inventado; os fatos em volta não podem ser.
 - O veredito é do Danilo: perguntar a opinião dele antes de escrever, nunca inventar.
 - Corta o bloco de "papel tático" e o "cenário máximo" do original: são os que mais esticam o vídeo.
-- Pedido de seguir no meio (opcional, teste): logo antes do contra-cenário, anunciando que ainda vem a parte em que dá errado.
+- Pedido de seguir só na última frase, depois do veredito, com o próximo vídeo (dia e assunto). No meio derrubou de 32% a 52% da plateia em dezembro de 2026.
 
 ## Ideias que combinam com o Danilo
 

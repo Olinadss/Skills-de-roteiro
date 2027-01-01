@@ -11,9 +11,9 @@ Base: bernardo.central, Abel Ferreira (2:32, encurtado para o tamanho do Danilo)
 | GANCHO DE CONTRASTE | 0–5s | ~15 | Duas quedas concretas e o topo de hoje na mesma frase. O nome pode ficar para o fim do gancho, mas o rosto já aparece na tela. |
 | NOME | 5–8s | ~8 | Quem é, sem apresentação longa. |
 | AS QUEDAS | 8–28s | ~50 | No máximo 3 quedas, cada uma com ano ou idade. Corta infância e passagens sem queda. |
-| A CHANCE | 28–38s | ~25 | A oportunidade que ninguém apostava. Se for testar o pedido de seguir no meio, ele vem logo depois deste bloco. |
+| A CHANCE | 28–38s | ~25 | A oportunidade que ninguém apostava. Sem pedido de seguir aqui: ele vai só na última frase. |
 | O TOPO | 38–48s | ~25 | Títulos ou números em sequência rápida. |
-| FECHO | últimos 5–8s | ~15 | Opinião do Danilo (pode ter concessão: "pode ser X, mas...") e repete o contraste do gancho. Opcional: pergunta curta. |
+| FECHO | últimos 5–8s | ~15 | Opinião do Danilo (pode ter concessão: "pode ser X, mas...") e repete o contraste do gancho. Pergunta curta e, na última frase, o pedido de seguir com o próximo vídeo. |
 
 ## Cuidados
 
