@@ -5,6 +5,7 @@
 - **Tese:** O Xavi já acertou uma vez, mas achar alguém melhor que o Yamal logo na sequência é difícil de acreditar.
 - **Duração estimada:** ~48s (~120 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Xavi diz que tem um melhor que o Yamal em La Masia
 - **Registro:** hook b (esconde o nome); 2ª frase "fala de alguém, e tem mais"; ~48s; sem pedido de seguir (decisão do Danilo)
 
 ## Roteiro (só as falas)
@@ -55,3 +56,25 @@ XAVI: TEM UM MELHOR QUE O YAMAL NA MASIA
 - Sem promessa de vídeo dos garotos da Masia e sem pedido de seguir (decisão do Danilo; a skill recomenda pedido com o próximo vídeo).
 - "Decidiu a Euro" virou "foi decisivo na Euro".
 - Opinião do Danilo saiu dos 8s e foi para o fim (pedido dele); a linha "eu, culé, é difícil de acreditar" foi cortada.
+
+## Legenda
+
+```
+Existe alguém na Masia melhor que o Yamal? 👀
+
+O Xavi avisou do Yamal antes de todo mundo. Agora, segundo o Casillas, diz que tem outro ainda melhor.
+
+Pra mim, achar outro Yamal logo na sequência é surreal. Mas se o Xavi estiver certo, o Barça tem duas joias nas mãos.
+
+Verdade ou exagero do Xavi?
+
+Manda pro teu amigo culé que acha que outro Yamal não nasce tão cedo.
+
+#Barcelona #LamineYamal #Xavi #LaMasia #Casillas
+```
+
+**Comentário para fixar:**
+
+```
+E se for verdade: o Barça segura os dois ou vende um? 🤔
+```
