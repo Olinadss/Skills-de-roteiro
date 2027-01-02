@@ -5,6 +5,7 @@
 - **Tese:** O Alysson está fazendo mais na Inglaterra que o Estêvão e merece ser chamado em março, mesmo jogando na posição em que o Brasil tem mais opção.
 - **Duração estimada:** ~52s (~130 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** Todo mundo olhando o Estêvão. Quem explodiu foi o Alysson
 - **Registro:** hook b (esconde o nome); 2ª frase "fato que não fecha" (contraste Grêmio x Premier); ~52s; pedido no fim a definir
 
 ## Roteiro (só as falas)
