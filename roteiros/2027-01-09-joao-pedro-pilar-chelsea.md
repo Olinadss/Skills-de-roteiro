@@ -54,3 +54,25 @@ SEM ELE, O CHELSEA TRAVA
 
 - Opinião do Danilo: atacante de movimentação, participa muito, finaliza, dá assistência e cria chance; deixa o ataque dinâmico.
 - Alysson e João Pedro em dias seguidos: o primeiro pede pra seguir prometendo "outro brasileiro que tá se destacando na Premier League" no dia seguinte; o segundo vai sem pedido.
+
+## Legenda
+
+```
+João Pedro ou Palmer: quem faz mais falta pro Chelsea?
+
+Machucou em outubro, e o time perdeu pro Tottenham e pro Sunderland sem marcar. Voltou e fez 3 no Coventry.
+
+Pra mim não é só gol: é ele que deixa o ataque do Chelsea dinâmico.
+
+Pilar do Chelsea: sim ou não?
+
+Manda pro teu amigo que ainda acha que ele custou caro demais.
+
+#JoãoPedro #Chelsea #PremierLeague #Palmer #XabiAlonso
+```
+
+**Comentário para fixar:**
+
+```
+E na Seleção: ele merece a camisa 9 em março? 🤔
+```
