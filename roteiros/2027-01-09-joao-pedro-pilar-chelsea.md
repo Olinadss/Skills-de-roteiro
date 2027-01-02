@@ -5,6 +5,7 @@
 - **Tese:** O João Pedro é o pilar do Chelsea porque, além de fazer gol, é ele quem deixa o ataque dinâmico, e os dois meses sem ele provaram isso.
 - **Duração estimada:** ~52s (~130 palavras)
 - **Status:** aprovado
+- **Título (Shorts):** O jogador mais importante do Chelsea não é o Palmer
 - **Registro:** hook b (esconde o nome); 2ª frase "fato que não fecha"; ~52s; pedido só se for o primeiro dos dois ("amanhã eu falo de outro brasileiro que tá se destacando na Premier League")
 
 ## Roteiro (só as falas)
