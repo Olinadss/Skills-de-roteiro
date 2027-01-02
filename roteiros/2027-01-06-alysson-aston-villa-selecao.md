@@ -53,3 +53,25 @@ NUNCA FOI CHAMADO PRA SELEÇÃO
 
 - Opinião do Danilo: tem que ser chamado (finalização, passe, ajuda defensiva); único problema é a posição, onde o Brasil tem mais opção. Virou a objeção.
 - Estêvão só como comparação, sem crítica.
+
+## Legenda
+
+```
+Todo mundo olhando o Estêvão. Os gols foram do Alysson.
+
+Dois gols em Stamford Bridge, contra o Chelsea do Estêvão, com o Villa jogando com um a menos.
+
+Pra mim, tem que ser chamado em março. O único problema é a posição: é onde o Brasil mais tem opção.
+
+Você levaria o Alysson pra Seleção: sim ou não?
+
+Manda pro teu amigo gremista que não botava fé nele.
+
+#Alysson #AstonVilla #SeleçãoBrasileira #PremierLeague #Ancelotti
+```
+
+**Comentário para fixar:**
+
+```
+E se ele for chamado, tira a vaga de quem? 🤔
+```
