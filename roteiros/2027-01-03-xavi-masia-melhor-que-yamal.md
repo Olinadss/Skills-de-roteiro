@@ -14,18 +14,16 @@ O melhor garoto da Masia não é o Yamal. Quem disse foi o Xavi, e ele já acert
 
 E quem contou foi o Casillas. Ídolo do Real. Que ainda admitiu ter inveja do Barça.
 
-E eu, culé, vou ser sincero: é muito difícil de acreditar.
-
 Em 2023, o Xavi falou pro Casillas de um garoto da base que ninguém conhecia. Era o Yamal. Agora disse que tem outro. Que joga ainda mais e ainda não apareceu.
 
-Pô, o Yamal tem 19 anos. Já é campeão do mundo, foi decisivo na Euro e tá com números bizarros nessa temporada. Achar outro desse logo na sequência é surreal.
+Ah, mas é papo de ex-técnico. Pode ser. Só que o Casillas disse que sente inveja de quantos garotos o Barça coloca pra jogar. Goleiro do Real não ia inventar elogio pro Barça.
 
-Ah, mas o Xavi acertou da outra vez. Acertou. E o Casillas, que tem inveja de quantos garotos o Barça coloca pra jogar, não ia inventar elogio.
+Mas pô, o Yamal tem 19 anos. Já é campeão do mundo, foi decisivo na Euro e tá com números bizarros nessa temporada. Pra mim, achar outro desse logo na sequência é surreal. Mas tudo pode acontecer. E se o Xavi estiver certo, o Barça tem duas joias nas mãos.
 
-Então tudo pode acontecer. E se ele estiver certo, o Barça tem duas joias nas mãos. Pra você, é verdade ou exagero do Xavi? Comenta aí.
+Pra você, é verdade ou exagero do Xavi? Comenta aí.
 ```
 
-Frase opcional do dérbi (depois do 5º parágrafo, só se o Yamal jogou bem em 02/01): "E ontem ele ainda voltou com [gol/assistência] contra o Espanyol."
+Frase opcional do dérbi (depois de "nessa temporada", no 5º parágrafo, só se o Yamal jogou bem em 02/01): "E ontem ele ainda voltou com [gol/assistência] contra o Espanyol."
 
 ## Texto na tela
 
@@ -56,3 +54,4 @@ XAVI: TEM UM MELHOR QUE O YAMAL NA MASIA
 - Pergunta "quem você acha que é?" trocada por "verdade ou exagero?": o público não acompanha a base.
 - Sem promessa de vídeo dos garotos da Masia e sem pedido de seguir (decisão do Danilo; a skill recomenda pedido com o próximo vídeo).
 - "Decidiu a Euro" virou "foi decisivo na Euro".
+- Opinião do Danilo saiu dos 8s e foi para o fim (pedido dele); a linha "eu, culé, é difícil de acreditar" foi cortada.
